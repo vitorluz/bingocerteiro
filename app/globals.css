@@ -1,26 +1,123 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff7e6;
+  --foreground: #1f1235;
+  --col-b: #2563eb;
+  --col-i: #e11d48;
+  --col-n: #16a34a;
+  --col-g: #f59e0b;
+  --col-o: #7c3aed;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-ink: #1f1235;
+  --color-cream: #fff7e6;
+  --color-col-b: var(--col-b);
+  --color-col-i: var(--col-i);
+  --color-col-n: var(--col-n);
+  --color-col-g: var(--col-g);
+  --color-col-o: var(--col-o);
   --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fredoka);
   --font-mono: var(--font-geist-mono);
-}
+  --animate-pop: pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+  --animate-shake: shake 0.6s ease-in-out;
+  --animate-ball-in: ball-in 0.7s cubic-bezier(0.2, 1.6, 0.4, 1);
+  --animate-wiggle: wiggle 2.4s ease-in-out infinite;
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-confetti: confetti 3.2s linear infinite;
+  --animate-stamp: stamp 0.45s cubic-bezier(0.2, 1.6, 0.4, 1);
+  --animate-tada: tada 1s ease-in-out;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @keyframes pop {
+    0% { transform: scale(0.6); opacity: 0.4; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes stamp {
+    0% { transform: scale(1.6) rotate(-12deg); opacity: 0; }
+    60% { transform: scale(0.92) rotate(3deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0); }
+  }
+  @keyframes shake {
+    0%, 100% { transform: rotate(0deg); }
+    20% { transform: rotate(-12deg) translateX(-6px); }
+    40% { transform: rotate(10deg) translateX(6px); }
+    60% { transform: rotate(-8deg); }
+    80% { transform: rotate(6deg); }
+  }
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes ball-in {
+    0% { transform: translateY(-80px) scale(0.3) rotate(-30deg); opacity: 0; }
+    100% { transform: translateY(0) scale(1) rotate(0); opacity: 1; }
+  }
+  @keyframes confetti {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0.8; }
+  }
+  @keyframes tada {
+    0% { transform: scale(1); }
+    10%, 20% { transform: scale(0.9) rotate(-3deg); }
+    30%, 50%, 70%, 90% { transform: scale(1.1) rotate(3deg); }
+    40%, 60%, 80% { transform: scale(1.1) rotate(-3deg); }
+    100% { transform: scale(1) rotate(0); }
   }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.12) 0 6px, transparent 7px),
+    radial-gradient(circle at 80% 10%, rgba(225, 29, 72, 0.12) 0 5px, transparent 6px),
+    radial-gradient(circle at 60% 70%, rgba(22, 163, 74, 0.12) 0 7px, transparent 8px),
+    radial-gradient(circle at 25% 85%, rgba(245, 158, 11, 0.16) 0 6px, transparent 7px),
+    radial-gradient(circle at 90% 60%, rgba(124, 58, 237, 0.12) 0 5px, transparent 6px);
+  background-size: 260px 260px;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+h1, h2, .font-display {
+  font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+}
+
+@layer components {
+  .card {
+    background: #fff;
+    border: 3px solid var(--foreground);
+    border-radius: 1.5rem;
+    box-shadow: 6px 6px 0 var(--foreground);
+  }
+
+  .btn {
+    font-family: var(--font-display), system-ui, sans-serif;
+    border: 3px solid var(--foreground);
+    border-radius: 999px;
+    box-shadow: 4px 4px 0 var(--foreground);
+    transition: transform 0.12s, box-shadow 0.12s;
+    font-weight: 700;
+  }
+  .btn:active:not(:disabled) {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--foreground);
+  }
+  .btn:disabled { opacity: 0.5; }
+
+  .input {
+    border: 3px solid var(--foreground);
+    border-radius: 1rem;
+    background: #fff;
+    padding: 0.75rem 1rem;
+    outline: none;
+  }
+  .input:focus { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.4); }
 }
