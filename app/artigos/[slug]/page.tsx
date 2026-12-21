@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/artigos/[slug]">)
   const artigo = getArtigo(slug);
   if (!artigo) notFound();
   const url = `/artigos/${artigo.slug}`;
+  const image = { url: `${url}/image1`, width: 1200, height: 630, alt: artigo.title };
   return {
     title: artigo.title,
     description: artigo.description,
@@ -28,8 +29,9 @@ export async function generateMetadata({ params }: PageProps<"/artigos/[slug]">)
       siteName: SITE_NAME,
       locale: "pt_BR",
       publishedTime: artigo.date,
+      images: [image],
     },
-    twitter: { card: "summary", title: artigo.title, description: artigo.description },
+    twitter: { card: "summary_large_image", title: artigo.title, description: artigo.description, images: [image] },
   };
 }
 
@@ -74,6 +76,7 @@ function ArtigoConteudo({ slug }: { slug: string }) {
             "@type": "Article",
             headline: artigo.title,
             description: artigo.description,
+            image: `${url}/image1`,
             datePublished: artigo.date,
             dateModified: artigo.date,
             inLanguage: "pt-BR",
@@ -127,6 +130,21 @@ function ArtigoConteudo({ slug }: { slug: string }) {
         </header>
         <div className="prose-bingo" dangerouslySetInnerHTML={{ __html: artigo.html }} />
       </article>
+
+      {/* Visível na página para o Google Imagens indexar, não só na meta tag. */}
+      <figure className="card p-4 sm:p-6 mt-8">
+        <h2 className="text-2xl font-bold mb-3">Compartilhe este artigo</h2>
+        {/* eslint-disable-next-line @next/next/no-img-element -- PNG já sai pronto em 1200x630 */}
+        <img
+          src={`/artigos/${artigo.slug}/image1`}
+          alt={`${artigo.title} | ${SITE_NAME}`}
+          width={1200}
+          height={630}
+          loading="lazy"
+          className="w-full h-auto rounded-xl border-2 border-ink"
+        />
+        <figcaption className="text-ink/60 text-sm mt-2">{artigo.title}</figcaption>
+      </figure>
 
       <aside className="card bg-col-g p-6 sm:p-8 mt-8 flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
         <span className="text-6xl animate-wiggle">🎒</span>

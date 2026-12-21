@@ -32,6 +32,7 @@ COPY --from=build /app/public ./public
 COPY --from=build /app/next.config.ts /app/tsconfig.json /app/server.ts ./
 COPY --from=build /app/lib ./lib
 COPY --from=build /app/content ./content
+COPY --from=build /app/assets ./assets
 USER node
 EXPOSE 3000
 CMD ["node_modules/.bin/tsx", "server.ts"]
