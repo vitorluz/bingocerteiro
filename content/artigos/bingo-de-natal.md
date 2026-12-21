@@ -53,7 +53,7 @@ Parte da graça do bingo de Natal está nos apelidos. Alguns já existem e caem 
 - **25, o Natal!** Esse merece festa quando sai.
 - **31, o Réveillon!** Já lembra que a próxima festa está chegando.
 - **24, um dia inteiro**, que na noite de Natal vira "a véspera".
-- **33, a idade de Cristo**, ou **27**, dependendo da família. Tem casa que discute isso a noite toda, o que já é parte da diversão.
+- **33, a idade de Cristo**, que combina com o espírito da data.
 - **3, a Trindade**, para quem gosta de um toque religioso.
 - **12, uma dúzia**, que rende piada com as doze uvas da virada.
 

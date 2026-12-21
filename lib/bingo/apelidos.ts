@@ -17,7 +17,6 @@ export const APELIDOS: Record<number, string> = {
   22: "dois patinhos",
   24: "um dia inteiro",
   25: "o Natal",
-  27: "a idade do Cristo",
   30: "trintou",
   31: "o Réveillon",
   33: "a idade de Cristo",

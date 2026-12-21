@@ -46,7 +46,7 @@ O cantador é o apresentador do programa. Algumas ideias:
 - **Dramatize as pedras famosas.** "Treze... azar ou sorte?" com uma pausa antes de completar.
 - **Comente o jogo.** "Já saíram três pedras do O seguidas, alguém aí tá torcendo pro O?"
 - **Envolva as pessoas.** Pergunte quem está mais perto de ganhar, provoque o primo que nunca ganha.
-- **Faça piada com a idade de Cristo.** Quando sair o 27 ou o 33, pergunte à mesa qual é a idade certa. Sempre rende discussão.
+- **Capriche no 33.** "Trinta e três... a idade de Cristo!", dito com cara séria, rende risada em qualquer mesa.
 - **Anuncie o prêmio antes de começar.** Mostre o prêmio, faça suspense, conte uma história sobre ele.
 
 Não precisa ser engraçado o tempo todo. Uma boa piada a cada cinco ou seis pedras já mantém o clima.

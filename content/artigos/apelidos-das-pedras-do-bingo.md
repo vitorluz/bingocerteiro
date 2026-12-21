@@ -33,7 +33,6 @@ No bingo de 75 pedras, cada letra da palavra BINGO cobre uma faixa de números: 
 | I | 22 | Dois patinhos |
 | I | 24 | Um dia inteiro |
 | I | 25 | O Natal |
-| I | 27 | A idade do Cristo |
 | I | 30 | Trintou |
 | N | 31 | O Réveillon |
 | N | 33 | A idade de Cristo |
@@ -50,7 +49,7 @@ No bingo de 75 pedras, cada letra da palavra BINGO cobre uma faixa de números: 
 | O | 70 | É fim de papo |
 | O | 75 | Fim da fila |
 
-Repare que tem pedra com "duas idades de Cristo": o 27 e o 33. As duas versões circulam por aí, e a discussão sobre qual é a certa costuma render mais risada do que o próprio prêmio. Na dúvida, cante as duas e deixe a mesa votar.
+Os apelidos mudam de cidade para cidade e de família para família. Se na sua casa uma pedra tem outro nome, vale o da sua casa.
 
 ## De onde vêm esses apelidos
 

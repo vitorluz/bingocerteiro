@@ -69,7 +69,7 @@ Em grupo de idosos, o cantador é o coração da brincadeira. Algumas dicas:
 
 - Fale alto, devagar e de frente para o grupo.
 - Use os apelidos das pedras, que muitos reconhecem da juventude: "22, dois patinhos na lagoa!", "60, bodas de diamante!", "65, a aposentadoria!".
-- Brinque com o 27 e o 33, as duas versões da "idade de Cristo". Sempre tem alguém para defender a sua.
+- Capriche nas pedras com história, como o 33, a idade de Cristo, e o 15, a debutante. Sempre tem alguém com uma lembrança para contar.
 - Puxe conversa entre as rodadas.
 
 Tem mais dicas em [como ser cantador de bingo](/artigos/como-ser-cantador-de-bingo) e uma lista completa em [apelidos das pedras do bingo](/artigos/apelidos-das-pedras-do-bingo).
