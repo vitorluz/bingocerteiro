@@ -19,6 +19,13 @@ export const metadata: Metadata = {
   applicationName: "Bingo",
   alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: SITE_NAME, locale: "pt_BR", url: "/" },
+  icons: {
+    icon: [
+      { url: "/icons/favicon-96x96.png", type: "image/png", sizes: "96x96" },
+      { url: "/icons/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: { url: "/icons/apple-touch-icon.png", sizes: "180x180" },
+  },
   appleWebApp: { capable: true, title: "Bingo", statusBarStyle: "black-translucent" },
 };
 
