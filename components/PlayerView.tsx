@@ -1,12 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useState } from "react";
 import { useLocalStorage } from "@/hooks/useClientValue";
 import { useRoom } from "@/hooks/useRoom";
 import { request } from "@/lib/socket-client";
 import { missingForPattern } from "@/lib/bingo/engine";
 import { colorOf } from "@/lib/bingo/colors";
-import { PATTERN_LABELS } from "@/lib/bingo/types";
+import { PATTERN_LABELS, ROOM_NOT_FOUND } from "@/lib/bingo/types";
+import { useRoomExists } from "@/hooks/useRoomExists";
+import { RoomChecking, RoomNotFound } from "./RoomNotFound";
 import { Ball } from "./Ball";
 import { BingoCard } from "./BingoCard";
 import { WinnerOverlay } from "./WinnerOverlay";
@@ -17,6 +20,7 @@ export function PlayerView({ code }: { code: string }) {
   const [name, setName] = useState("");
   const [joining, setJoining] = useState(false);
   const [joinError, setJoinError] = useState<string | null>(null);
+  const [roomGone, setRoomGone] = useState(false);
 
   // só assina a sala depois de ter um playerId (reconexão) ou após o join inicial
   const subscribe = useCallback(async () => {
@@ -26,6 +30,7 @@ export function PlayerView({ code }: { code: string }) {
   }, [code, playerId]);
 
   const room = useRoom(subscribe);
+  const existence = useRoomExists(code);
 
   async function join() {
     if (!name.trim()) return;
@@ -36,13 +41,17 @@ export function PlayerView({ code }: { code: string }) {
       room.applySnapshot(res.snapshot);
       setPlayerId(res.playerId);
     } catch (e) {
-      setJoinError((e as Error).message);
+      const msg = (e as Error).message;
+      if (msg === ROOM_NOT_FOUND) setRoomGone(true);
+      else setJoinError(msg);
     } finally {
       setJoining(false);
     }
   }
 
   if (playerId === undefined) return null;
+  if (existence === "missing" || roomGone || room.error === ROOM_NOT_FOUND) return <RoomNotFound code={code} />;
+  if (existence === "checking" && !room.snapshot) return <RoomChecking />;
 
   const snap = room.snapshot;
   const needsJoin = !playerId || (room.error && room.error !== "__needs_join__" && !snap);
@@ -82,6 +91,9 @@ export function PlayerView({ code }: { code: string }) {
             {joinError && <p className="text-col-i text-sm">{joinError}</p>}
           </form>
         )}
+        <Link href="/" className="text-sm font-semibold text-ink/60 hover:text-ink hover:underline">
+          ← Voltar ao início
+        </Link>
       </main>
     );
   }

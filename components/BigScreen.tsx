@@ -4,7 +4,8 @@ import { useCallback } from "react";
 import { useOrigin } from "@/hooks/useClientValue";
 import { useRoom } from "@/hooks/useRoom";
 import { request } from "@/lib/socket-client";
-import { PATTERN_LABELS } from "@/lib/bingo/types";
+import { PATTERN_LABELS, ROOM_NOT_FOUND } from "@/lib/bingo/types";
+import { RoomNotFound } from "./RoomNotFound";
 import { Ball } from "./Ball";
 import { DrawnGrid } from "./DrawnGrid";
 import { QrCode } from "./QrCode";
@@ -16,6 +17,7 @@ export function BigScreen({ code }: { code: string }) {
   const room = useRoom(subscribe);
   const snap = room.snapshot;
 
+  if (room.error === ROOM_NOT_FOUND && !snap) return <RoomNotFound code={code} />;
   if (room.error && !snap) {
     return <main className="flex-1 flex items-center justify-center text-2xl text-col-i">{room.error}</main>;
   }

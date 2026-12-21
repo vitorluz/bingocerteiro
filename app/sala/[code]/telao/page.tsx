@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { BigScreen } from "@/components/BigScreen";
+
+export const metadata: Metadata = { robots: { index: false, follow: false } };
 
 export default function TelaoPage({ params }: PageProps<"/sala/[code]/telao">) {
   return (

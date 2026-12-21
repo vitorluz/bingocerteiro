@@ -1,3 +1,9 @@
+/** Mensagem única de sala inexistente, usada pelo servidor e pelo cliente. */
+export const ROOM_NOT_FOUND = "Sala não encontrada";
+
+/** Formato do código: 4 caracteres sem os ambíguos 0, O, 1 e I. */
+export const ROOM_CODE_RE = /^[A-HJ-NP-Z2-9]{4}$/;
+
 export type Pattern = "linha-horizontal" | "linha-vertical" | "cartela-cheia";
 
 export const PATTERN_LABELS: Record<Pattern, string> = {
@@ -71,6 +77,7 @@ export interface ClientToServerEvents {
   "host:endRound": (input: { code: string; hostToken: string }, ack: Ack<Snapshot>) => void;
   "room:join": (input: { code: string; name: string; playerId?: string }, ack: Ack<{ playerId: string; snapshot: Snapshot }>) => void;
   "room:watch": (input: { code: string }, ack: Ack<Snapshot>) => void;
+  "room:exists": (input: { code: string }, ack: Ack<{ exists: boolean }>) => void;
 }
 
 export interface ServerToClientEvents {

@@ -6,7 +6,8 @@ import { useLocalStorage, useOrigin } from "@/hooks/useClientValue";
 import { useRoom } from "@/hooks/useRoom";
 import { useShake } from "@/hooks/useShake";
 import { request } from "@/lib/socket-client";
-import { PATTERN_LABELS, type Pattern } from "@/lib/bingo/types";
+import { PATTERN_LABELS, ROOM_NOT_FOUND, type Pattern } from "@/lib/bingo/types";
+import { RoomNotFound } from "./RoomNotFound";
 import { Ball } from "./Ball";
 import { DrawnGrid } from "./DrawnGrid";
 import { QrCode } from "./QrCode";
@@ -69,6 +70,7 @@ export function HostPanel({ code }: { code: string }) {
   const shake = useShake(draw);
 
   if (hostToken === undefined) return null;
+  if (room.error === ROOM_NOT_FOUND && !snap) return <RoomNotFound code={code} />;
   if (!hostToken || (room.error && !snap)) {
     return (
       <main className="flex-1 flex flex-col items-center justify-center gap-4 p-6 text-center">

@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { HostPanel } from "@/components/HostPanel";
+
+export const metadata: Metadata = { robots: { index: false, follow: false } };
 
 export default function HostPage({ params }: PageProps<"/host/[code]">) {
   return (

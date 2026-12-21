@@ -95,7 +95,10 @@ h1, h2, .font-display {
     background: #fff;
     border: 3px solid var(--foreground);
     border-radius: 1.5rem;
-    box-shadow: 6px 6px 0 var(--foreground);
+    box-shadow: 4px 4px 0 var(--foreground);
+  }
+  @media (min-width: 640px) {
+    .card { box-shadow: 6px 6px 0 var(--foreground); }
   }
 
   .btn {
@@ -121,3 +124,78 @@ h1, h2, .font-display {
   }
   .input:focus { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.4); }
 }
+
+/* Texto dos artigos (HTML gerado do Markdown) */
+.prose-bingo {
+  font-size: 1.075rem;
+  line-height: 1.75;
+  color: #2d2142;
+}
+.prose-bingo > * + * { margin-top: 1.1em; }
+.prose-bingo h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 2em;
+  color: var(--foreground);
+}
+.prose-bingo h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 999px;
+  background: var(--col-i);
+  margin-right: 0.45em;
+  vertical-align: middle;
+}
+.prose-bingo h2:nth-of-type(5n + 2)::before { background: var(--col-b); }
+.prose-bingo h2:nth-of-type(5n + 3)::before { background: var(--col-n); }
+.prose-bingo h2:nth-of-type(5n + 4)::before { background: var(--col-g); }
+.prose-bingo h2:nth-of-type(5n + 5)::before { background: var(--col-o); }
+.prose-bingo h3 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 1.6em;
+}
+.prose-bingo a {
+  color: var(--col-b);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.prose-bingo strong { color: var(--foreground); }
+.prose-bingo ul, .prose-bingo ol { padding-left: 1.4em; }
+.prose-bingo ul { list-style: disc; }
+.prose-bingo ol { list-style: decimal; }
+.prose-bingo li + li { margin-top: 0.35em; }
+.prose-bingo li::marker { color: var(--col-i); font-weight: 700; }
+.prose-bingo blockquote {
+  border-left: 5px solid var(--col-g);
+  background: #fff7e6;
+  padding: 0.8em 1.1em;
+  border-radius: 0 1rem 1rem 0;
+}
+.prose-bingo table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 3px solid var(--foreground);
+  border-radius: 1rem;
+  overflow: hidden;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+.prose-bingo th {
+  background: var(--foreground);
+  color: #fff;
+  text-align: left;
+  padding: 0.6em 0.9em;
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+.prose-bingo td { padding: 0.55em 0.9em; border-top: 1px solid #1f123522; }
+.prose-bingo tr:nth-child(even) td { background: #fff7e6; }
+.prose-bingo hr { border: 0; border-top: 3px dashed #1f123533; margin: 2em 0; }

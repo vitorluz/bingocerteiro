@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PlayerView } from "@/components/PlayerView";
+
+export const metadata: Metadata = { robots: { index: false, follow: false } };
 
 export default function SalaPage({ params }: PageProps<"/sala/[code]">) {
   return (

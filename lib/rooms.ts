@@ -11,6 +11,7 @@ import type {
   TiebreakRoll,
   Winner,
 } from "./bingo/types";
+import { ROOM_NOT_FOUND } from "./bingo/types";
 
 export interface Player {
   id: string;
@@ -68,12 +69,16 @@ export class RoomManager {
   /* ----------------------------- consultas ----------------------------- */
 
   get(code: string): Room | undefined {
-    return this.rooms.get(code.toUpperCase());
+    return this.rooms.get(String(code ?? "").toUpperCase());
+  }
+
+  exists(code: string): boolean {
+    return this.get(code) !== undefined;
   }
 
   private require(code: string): Room {
     const room = this.get(code);
-    if (!room) throw new RoomError("Sala não encontrada");
+    if (!room) throw new RoomError(ROOM_NOT_FOUND);
     room.lastActivity = Date.now();
     return room;
   }

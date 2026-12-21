@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import next from "next";
 import { Server } from "socket.io";
 import { RoomManager, RoomError } from "./lib/rooms";
-import type { ClientToServerEvents, ServerToClientEvents } from "./lib/bingo/types";
+import { ROOM_NOT_FOUND, type ClientToServerEvents, type ServerToClientEvents } from "./lib/bingo/types";
 
 const port = parseInt(process.env.PORT || "3000", 10);
 const dev = process.env.NODE_ENV !== "production";
@@ -110,12 +110,16 @@ app.prepare().then(() => {
       ack(
         guard(() => {
           const room = rooms.get(code);
-          if (!room) throw new RoomError("Sala não encontrada");
+          if (!room) throw new RoomError(ROOM_NOT_FOUND);
           socket.data = { code: room.code, role: "watcher" };
           socket.join(roomChannel(room.code));
           return rooms.snapshot(room);
         }),
       );
+    });
+
+    socket.on("room:exists", ({ code }, ack) => {
+      ack(guard(() => ({ exists: rooms.exists(code) })));
     });
 
     socket.on("disconnect", () => {
