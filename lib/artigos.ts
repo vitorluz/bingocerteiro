@@ -14,6 +14,7 @@ export interface Artigo {
   slug: string;
   title: string;
   description: string;
+  keywords: string[];
   date: string;
   category: Category;
   emoji: string;
@@ -80,6 +81,7 @@ function load(): Artigo[] {
         slug: file.replace(/\.md$/, ""),
         title: data.title ?? file,
         description: data.description ?? "",
+        keywords: (data.keywords ?? "").split(",").map((k) => k.trim()).filter(Boolean),
         date: data.date ?? "2026-12-20",
         category,
         emoji: data.emoji ?? "🎱",

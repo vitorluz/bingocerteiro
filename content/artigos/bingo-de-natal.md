@@ -1,6 +1,7 @@
 ---
 title: "Bingo de Natal: roteiro, prêmios e apelidos para a ceia"
 description: "Bingo de Natal na ceia ou no amigo secreto: roteiro da noite, prêmios natalinos baratos, apelidos temáticos das pedras e dicas para usar a TV da sala."
+keywords: "bingo de Natal, brincadeiras de Natal em família, bingo na ceia de Natal, bingo com amigo secreto, prêmios para bingo de Natal, bingo natalino"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🎄"

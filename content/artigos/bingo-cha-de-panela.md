@@ -1,6 +1,7 @@
 ---
 title: "Bingo chá de panela: regras, prendas e versão no papel"
 description: "Bingo chá de panela divertido: versão no papel com nomes de utensílios, prendas para a noiva, ideias de prêmios e como encaixar tudo no roteiro do chá."
+keywords: "bingo chá de panela, brincadeiras para chá de panela, bingo de utensílios de cozinha, prendas para a noiva, prêmios para chá de panela, bingo chá de cozinha"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🍳"

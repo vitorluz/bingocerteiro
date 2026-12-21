@@ -1,6 +1,7 @@
 ---
 title: "Bingo 75 ou 90 bolas: qual a diferença e qual escolher"
 description: "Bingo 75 ou 90 bolas? Entenda as diferenças de cartela, prêmios e ritmo entre os dois formatos e descubra qual combina mais com a sua festa em casa."
+keywords: "bingo 75 bolas, bingo 90 bolas, diferença entre bingo 75 e 90, cartela de bingo 75, cartela de bingo 90, tipos de bingo"
 date: "2026-12-20"
 category: "Curiosidades"
 emoji: "🔢"

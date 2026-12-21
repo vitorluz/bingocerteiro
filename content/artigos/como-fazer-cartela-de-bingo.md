@@ -1,6 +1,7 @@
 ---
 title: "Como fazer cartela de bingo 5x5 do jeito certo"
 description: "Veja como fazer cartela de bingo 5x5 correta: faixas de B a O, centro livre, sem repetir números, montagem à mão para festa e dicas práticas de impressão."
+keywords: "como fazer cartela de bingo, cartela de bingo 5x5, cartela de bingo 75 números, cartela de bingo à mão, imprimir cartela de bingo, números da cartela de bingo"
 date: "2026-12-20"
 category: "Ideias"
 emoji: "✏️"

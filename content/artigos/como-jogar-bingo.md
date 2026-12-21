@@ -1,6 +1,7 @@
 ---
 title: "Como jogar bingo: regras completas para iniciantes"
 description: "Aprenda como jogar bingo do zero: cartela, as 75 pedras, como cantar, marcar, gritar bingo e conferir o vencedor. Regras simples para a festa de hoje."
+keywords: "como jogar bingo, regras do bingo, bingo para iniciantes, como funciona o bingo, bingo de 75 pedras, como marcar a cartela de bingo"
 date: "2026-12-20"
 category: "Regras"
 emoji: "🎱"

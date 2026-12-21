@@ -1,6 +1,7 @@
 ---
 title: "Apelidos das pedras do bingo: lista completa por coluna"
 description: "Os apelidos das pedras do bingo mais cantados no Brasil, do 1 ao 75, organizados por coluna B-I-N-G-O, e dicas para criar os apelidos da sua família."
+keywords: "apelidos das pedras do bingo, apelidos dos números do bingo, frases para cantar bingo, dois patinhos na lagoa, 51 boa ideia, pedras do bingo de 1 a 75"
 date: "2026-12-20"
 category: "Curiosidades"
 emoji: "🗣️"

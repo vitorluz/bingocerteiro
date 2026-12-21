@@ -1,6 +1,7 @@
 ---
 title: "Bingo para idosos: como adaptar em casa e em asilos"
 description: "Bingo para idosos em casa, asilos e centros de convivência: como adaptar com letras grandes, ritmo calmo, telão e sorteio com intervalo maior."
+keywords: "bingo para idosos, atividades para idosos, bingo para terceira idade, bingo em asilo, bingo com letras grandes, atividades em grupo para idosos, centro de convivência"
 date: "2026-12-20"
 category: "Ideias"
 emoji: "👵"

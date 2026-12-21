@@ -5,7 +5,8 @@ import { Suspense } from "react";
 import { ArtigoCard, CATEGORY_COLORS } from "@/components/ArtigoCard";
 import { JsonLd } from "@/components/JsonLd";
 import { formatDate, getArtigo, getArtigos, getRelacionados } from "@/lib/artigos";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { artigoSchema } from "@/lib/schema";
+import { SITE_NAME } from "@/lib/site";
 
 export function generateStaticParams() {
   return getArtigos().map((a) => ({ slug: a.slug }));
@@ -20,6 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/artigos/[slug]">)
   return {
     title: artigo.title,
     description: artigo.description,
+    keywords: artigo.keywords,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
@@ -64,50 +66,11 @@ function ArtigoSkeleton() {
 function ArtigoConteudo({ slug }: { slug: string }) {
   const artigo = getArtigo(slug);
   if (!artigo) notFound();
-  const url = `${SITE_URL}/artigos/${artigo.slug}`;
   const relacionados = getRelacionados(artigo);
 
   return (
     <main className="w-full max-w-3xl mx-auto px-4 sm:px-6 pb-10">
-      <JsonLd
-        data={[
-          {
-            "@context": "https://schema.org",
-            "@type": "Article",
-            headline: artigo.title,
-            description: artigo.description,
-            image: `${url}/image1`,
-            datePublished: artigo.date,
-            dateModified: artigo.date,
-            inLanguage: "pt-BR",
-            mainEntityOfPage: url,
-            author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-            publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Início", item: SITE_URL },
-              { "@type": "ListItem", position: 2, name: "Artigos", item: `${SITE_URL}/artigos` },
-              { "@type": "ListItem", position: 3, name: artigo.title, item: url },
-            ],
-          },
-          ...(artigo.faqs.length
-            ? [
-                {
-                  "@context": "https://schema.org",
-                  "@type": "FAQPage",
-                  mainEntity: artigo.faqs.map((f) => ({
-                    "@type": "Question",
-                    name: f.question,
-                    acceptedAnswer: { "@type": "Answer", text: f.answer },
-                  })),
-                },
-              ]
-            : []),
-        ]}
-      />
+      <JsonLd data={artigoSchema(artigo)} />
 
       <nav aria-label="Trilha" className="text-sm text-ink/60 py-4">
         <Link href="/" className="hover:underline">Início</Link> ›{" "}

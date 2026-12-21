@@ -1,6 +1,7 @@
 ---
 title: "Bingo de aniversário: ideias para festa adulta e infantil"
 description: "Bingo de aniversário para festa adulta ou infantil: como escolher o tema, prêmios que agradam e o bingo com fatos sobre o aniversariante. Ideias práticas."
+keywords: "bingo de aniversário, brincadeiras para aniversário, bingo para festa adulta, bingo para festa infantil, bingo personalizado, prêmios para bingo de aniversário"
 date: "2026-12-20"
 category: "Ideias"
 emoji: "🎂"

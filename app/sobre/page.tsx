@@ -3,14 +3,25 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
+import { aboutSchema } from "@/lib/schema";
+import { OG_IMAGE, SITE_NAME } from "@/lib/site";
 
 export const ensureStatic = "navigation";
 
+const TITLE = "Sobre: um bingo que nasceu numa festa de família";
+const DESCRIPTION =
+  "O Bingo sem engolir barriga foi idealizado observando uma família jogando bingo no papel. Tudo foi anotado e virou um app grátis para confraternizações.";
+
 export const metadata: Metadata = {
-  title: "Sobre: um bingo que nasceu numa festa de família",
-  description:
-    "O Bingo sem engolir barriga foi idealizado observando uma família jogando bingo no papel. Tudo foi anotado e virou um app grátis para confraternizações.",
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "sobre o Bingo sem engolir barriga",
+    "app de bingo grátis",
+    "bingo de família",
+    "bingo para confraternização",
+    "engolir barriga no bingo",
+  ],
   alternates: { canonical: "/sobre" },
   openGraph: { type: "website", url: "/sobre", siteName: SITE_NAME, locale: "pt_BR", images: [OG_IMAGE] },
 };
@@ -45,15 +56,7 @@ const ANOTACOES: { nota: string; virou: string; cor: string }[] = [
 export default function SobrePage() {
   return (
     <div className="flex-1 flex flex-col">
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "AboutPage",
-          name: "Sobre o Bingo sem engolir barriga",
-          url: `${SITE_URL}/sobre`,
-          inLanguage: "pt-BR",
-        }}
-      />
+      <JsonLd data={aboutSchema(TITLE, DESCRIPTION)} />
       <SiteHeader />
       <main className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-6">
         <section className="text-center py-6 sm:py-10 flex flex-col items-center gap-3">

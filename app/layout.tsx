@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fredoka, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { DEFAULT_KEYWORDS, HOME_DESCRIPTION, HOME_TITLE, SITE_NAME, SITE_URL } from "@/lib/site";
 import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
@@ -13,9 +13,9 @@ const fredoka = Fredoka({ variable: "--font-fredoka", subsets: ["latin"], weight
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Bingo online grátis para festas | Bingo sem engolir barriga", template: `%s | ${SITE_NAME}` },
-  description:
-    "Bingo de festa em tempo real: crie a sala, mostre o QR code e todo mundo joga pelo celular. As cartelas se marcam sozinhas.",
+  title: { default: HOME_TITLE, template: `%s | ${SITE_NAME}` },
+  description: HOME_DESCRIPTION,
+  keywords: DEFAULT_KEYWORDS,
   applicationName: "Bingo",
   alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: SITE_NAME, locale: "pt_BR", url: "/" },

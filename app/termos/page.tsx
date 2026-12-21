@@ -1,20 +1,31 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactEmail, LegalPage } from "@/components/LegalPage";
+import { legalSchema } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
 export const ensureStatic = "navigation";
 
+const TITLE = "Termos de uso";
+const DESCRIPTION =
+  "Regras para usar o Bingo sem engolir barriga: serviço grátis, salas temporárias, proibição de apostas em dinheiro, prêmios por conta do anfitrião e limites de responsabilidade.";
+
 export const metadata: Metadata = {
-  title: "Termos de uso",
-  description:
-    "Regras para usar o Bingo sem engolir barriga: serviço grátis, salas temporárias, proibição de apostas em dinheiro, prêmios por conta do anfitrião e limites de responsabilidade.",
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "termos de uso",
+    "regras de uso do bingo online",
+    "bingo recreativo",
+    "bingo sem apostas",
+    "condições de uso",
+  ],
   alternates: { canonical: "/termos" },
 };
 
 export default function TermosPage() {
   return (
-    <LegalPage title="Termos de uso" emoji="📜">
+    <LegalPage schema={legalSchema("/termos", TITLE, DESCRIPTION)} title="Termos de uso" emoji="📜">
       <p>
         Estes termos valem para quem usa o {SITE_NAME}, seja criando uma sala, jogando ou lendo os artigos. Ao usar o
         site, você concorda com eles e com a <Link href="/privacidade">política de privacidade</Link>.

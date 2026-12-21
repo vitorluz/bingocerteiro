@@ -1,11 +1,20 @@
+import { JsonLd } from "./JsonLd";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { formatDate } from "@/lib/artigos";
 import { CONTACT_EMAIL, LEGAL_UPDATED_AT } from "@/lib/site";
 
-export function LegalPage({ title, emoji, children }: { title: string; emoji: string; children: React.ReactNode }) {
+interface LegalPageProps {
+  title: string;
+  emoji: string;
+  schema: unknown;
+  children: React.ReactNode;
+}
+
+export function LegalPage({ title, emoji, schema, children }: LegalPageProps) {
   return (
     <div className="flex-1 flex flex-col">
+      <JsonLd data={schema} />
       <SiteHeader />
       <main className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-6">
         <article className="card p-6 sm:p-10 mt-2">

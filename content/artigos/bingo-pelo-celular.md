@@ -1,6 +1,7 @@
 ---
 title: "Bingo online grátis pelo celular com QR code"
 description: "Bingo online grátis pelo celular: passo a passo para criar a sala, chamar os convidados pelo QR code, sortear e mostrar tudo na TV, sem instalar nada."
+keywords: "bingo online grátis, bingo pelo celular, bingo com QR code, bingo online com amigos, sorteador de bingo, cartela de bingo no celular, bingo sem instalar aplicativo"
 date: "2026-12-20"
 category: "Regras"
 emoji: "📱"

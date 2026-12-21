@@ -1,6 +1,7 @@
 ---
 title: "Empate no bingo: o que fazer quando dois ganham juntos"
 description: "Deu empate no bingo? Veja 4 jeitos justos de desempatar quando dois ou mais completam na mesma pedra e descubra com que frequência isso acontece de verdade."
+keywords: "empate no bingo, desempate no bingo, dois ganhadores no bingo, regras de desempate, maior pedra no bingo, dividir o prêmio do bingo"
 date: "2026-12-20"
 category: "Regras"
 emoji: "🤝"

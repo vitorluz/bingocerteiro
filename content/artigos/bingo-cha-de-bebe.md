@@ -1,6 +1,7 @@
 ---
 title: "Bingo chá de bebê: como fazer, prêmios e variações"
 description: "Bingo chá de bebê sem complicação: como encaixar no roteiro do chá, ideias de prêmios para convidados e a versão no papel com fralda, chupeta e mamadeira."
+keywords: "bingo chá de bebê, brincadeiras para chá de bebê, como fazer bingo no chá de bebê, prêmios para chá de bebê, cartela de bingo chá de bebê, bingo chá de fraldas"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🍼"

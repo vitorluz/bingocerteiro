@@ -1,6 +1,7 @@
 ---
 title: "História do bingo: da loteria italiana às festas de família"
 description: "A história do bingo: da loteria italiana do século XVI à França, aos Estados Unidos e ao Brasil, onde o jogo vive hoje nas festas, quermesses e igrejas."
+keywords: "história do bingo, origem do bingo, quem inventou o bingo, bingo no Brasil, loteria italiana, por que se chama bingo"
 date: "2026-12-20"
 category: "Curiosidades"
 emoji: "📜"

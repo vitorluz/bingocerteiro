@@ -1,8 +1,11 @@
 import Link from "next/link";
 import { ArtigoCard } from "@/components/ArtigoCard";
 import { CreateRoomForm } from "@/components/CreateRoomForm";
+import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { getArtigos } from "@/lib/artigos";
+import { homeSchema } from "@/lib/schema";
+import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
 
 const BALLS = [
   { n: 7, c: "#2563eb", d: "0s" },
@@ -26,6 +29,7 @@ export default function Home() {
   const destaques = DESTAQUES.map((slug) => artigos.find((a) => a.slug === slug)).filter((a) => a !== undefined);
   return (
     <div className="flex-1 flex flex-col">
+      <JsonLd data={homeSchema(HOME_TITLE, HOME_DESCRIPTION)} />
       <main className="flex-1 flex flex-col items-center px-4 sm:px-6 pt-8 pb-6 sm:pt-14 gap-7 sm:gap-10">
         <div className="text-center flex flex-col items-center gap-3 sm:gap-4">
           <div className="flex gap-1.5 sm:gap-2">

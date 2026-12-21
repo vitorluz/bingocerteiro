@@ -1,6 +1,7 @@
 ---
 title: "Bingo de festa junina: prêmios, apelidos e como organizar"
 description: "Bingo de festa junina para quermesse, arraiá de escola ou igreja: prêmios típicos como cesta e frango, apelidos caipiras das pedras e roteiro sem confusão."
+keywords: "bingo de festa junina, bingo de quermesse, bingo no arraiá, brincadeiras de festa junina, prêmios para bingo junino, bingo na escola, bingo na igreja"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🌽"

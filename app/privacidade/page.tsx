@@ -1,20 +1,31 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactEmail, LegalPage } from "@/components/LegalPage";
+import { legalSchema } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
 export const ensureStatic = "navigation";
 
+const TITLE = "Política de privacidade e cookies";
+const DESCRIPTION =
+  "Como o Bingo sem engolir barriga trata seus dados: sem cadastro, nomes apagados com a sala, armazenamento no navegador, cookies de anúncios do Google e seus direitos.";
+
 export const metadata: Metadata = {
-  title: "Política de privacidade e cookies",
-  description:
-    "Como o Bingo sem engolir barriga trata seus dados: sem cadastro, nomes apagados com a sala, armazenamento no navegador, cookies de anúncios do Google e seus direitos.",
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "política de privacidade",
+    "política de cookies",
+    "LGPD",
+    "proteção de dados",
+    "privacidade no bingo online",
+  ],
   alternates: { canonical: "/privacidade" },
 };
 
 export default function PrivacidadePage() {
   return (
-    <LegalPage title="Política de privacidade e cookies" emoji="🔒">
+    <LegalPage schema={legalSchema("/privacidade", TITLE, DESCRIPTION)} title="Política de privacidade e cookies" emoji="🔒">
       <p>
         Esta política explica quais dados o {SITE_NAME} usa, por quê e por quanto tempo. Em resumo: o jogo não pede
         cadastro, os nomes dos jogadores somem junto com a sala e, com a sua permissão, o Google pode usar cookies para

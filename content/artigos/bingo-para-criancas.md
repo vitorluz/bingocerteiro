@@ -1,6 +1,7 @@
 ---
 title: "Bingo para crianças: versão educativa e dicas por idade"
 description: "Bingo para crianças com versões educativas de números, letras, contas e inglês, adaptações por idade, ideias de prêmios e como evitar choro de quem não ganha."
+keywords: "bingo para crianças, bingo infantil, bingo educativo, bingo de letras, bingo de números, bingo em inglês, atividades de alfabetização"
 date: "2026-12-20"
 category: "Ideias"
 emoji: "🧸"

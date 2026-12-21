@@ -2,6 +2,23 @@
 export const SITE_URL = (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/+$/, "");
 export const SITE_NAME = "Bingo sem engolir barriga";
 
+export const HOME_TITLE = `Bingo online grátis para festas | ${SITE_NAME}`;
+export const HOME_DESCRIPTION =
+  "Bingo de festa em tempo real: crie a sala, mostre o QR code e todo mundo joga pelo celular. As cartelas se marcam sozinhas.";
+
+/** Palavras-chave da home, herdadas pelas páginas que não definem as próprias. */
+export const DEFAULT_KEYWORDS = [
+  "bingo online",
+  "bingo online grátis",
+  "bingo para festas",
+  "bingo pelo celular",
+  "bingo com QR code",
+  "bingo em família",
+  "sorteador de bingo",
+  "cartela de bingo online",
+  "bingo sem cadastro",
+];
+
 /**
  * Imagem de compartilhamento padrão (app/opengraph-image.jpg). Páginas que definem o próprio
  * `openGraph` precisam incluí-la: o Next substitui o objeto do layout inteiro, inclusive a imagem.

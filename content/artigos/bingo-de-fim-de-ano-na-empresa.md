@@ -1,6 +1,7 @@
 ---
 title: "Bingo na confraternização da empresa: guia para o RH"
 description: "Como fazer bingo na confraternização da empresa, presencial ou com equipe híbrida: regras claras, prêmios corporativos e dicas para integrar os setores."
+keywords: "bingo na empresa, bingo na confraternização, brincadeiras para confraternização de empresa, bingo corporativo, festa de fim de ano da empresa, prêmios para bingo na empresa, bingo para equipe híbrida"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🏢"

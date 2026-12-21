@@ -1,6 +1,7 @@
 ---
 title: "Prêmios para bingo: ideias baratas, criativas e engraçadas"
 description: "Ideias de prêmios para bingo baratos, criativos e engraçados para festa de família, Natal, empresa, chá e crianças, com prêmio-mico e de consolação."
+keywords: "prêmios para bingo, ideias de prêmios para bingo, prêmios baratos para bingo, prêmios engraçados para bingo, prendas para bingo, prêmio de consolação, brindes para bingo"
 date: "2026-12-20"
 category: "Ideias"
 emoji: "🎁"

@@ -1,6 +1,7 @@
 ---
 title: "Cantador de bingo: como cantar as pedras e animar a festa"
 description: "Dicas práticas para ser um bom cantador de bingo: como cantar as pedras com letra, número e apelido, manter o ritmo, animar a plateia e lidar com reclamação."
+keywords: "cantador de bingo, como cantar bingo, como cantar as pedras do bingo, locutor de bingo, frases para cantar bingo, como animar um bingo"
 date: "2026-12-20"
 category: "Festas"
 emoji: "🎤"

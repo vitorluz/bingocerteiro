@@ -1,6 +1,7 @@
 ---
 title: "Probabilidade no bingo: quantas pedras até alguém ganhar"
 description: "Probabilidade no bingo na prática: quantas pedras saem até alguém ganhar, por que mais jogadores aceleram e empatam mais, e quantas rodadas cabem na festa."
+keywords: "probabilidade no bingo, chance de ganhar no bingo, quantas pedras até alguém ganhar, matemática do bingo, simulação de bingo, quanto dura uma rodada de bingo"
 date: "2026-12-20"
 category: "Curiosidades"
 emoji: "📊"

@@ -1,6 +1,7 @@
 ---
 title: "Bingo em festa de família: guia completo para organizar"
 description: "Como fazer um bingo em festa de família sem confusão: quantas rodadas, prêmios, quem canta e como evitar a briga de quem gritou primeiro. Guia prático."
+keywords: "bingo em festa de família, como organizar um bingo, bingo em casa, brincadeiras para festa de família, quantas rodadas de bingo, prêmios para bingo em família"
 date: "2026-12-20"
 category: "Festas"
 emoji: "👨‍👩‍👧‍👦"

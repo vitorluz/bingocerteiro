@@ -1,6 +1,7 @@
 ---
 title: "Formas de ganhar no bingo: linha, coluna e cartela cheia"
 description: "Conheça as formas de ganhar no bingo: linha, coluna, cartela cheia, diagonal, quatro cantos, X e moldura. Veja qual dura mais e escolha a melhor rodada."
+keywords: "formas de ganhar no bingo, tipos de vitória no bingo, cartela cheia, linha no bingo, coluna no bingo, quatro cantos no bingo, bingo diagonal"
 date: "2026-12-20"
 category: "Regras"
 emoji: "🏆"
