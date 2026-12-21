@@ -3,7 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const ensureStatic = "navigation";
 
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "O Bingo sem engolir barriga foi idealizado observando uma família jogando bingo no papel. Tudo foi anotado e virou um app grátis para confraternizações.",
   alternates: { canonical: "/sobre" },
-  openGraph: { type: "website", url: "/sobre", siteName: SITE_NAME },
+  openGraph: { type: "website", url: "/sobre", siteName: SITE_NAME, locale: "pt_BR", images: [OG_IMAGE] },
 };
 
 const ANOTACOES: { nota: string; virou: string; cor: string }[] = [

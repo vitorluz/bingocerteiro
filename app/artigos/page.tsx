@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { ArtigoCard } from "@/components/ArtigoCard";
 import { JsonLd } from "@/components/JsonLd";
 import { CATEGORIES, getArtigos } from "@/lib/artigos";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Artigos sobre bingo: regras, ideias e festas",
   description:
     "Regras do bingo, apelidos das pedras, ideias de prêmios e como organizar bingo no Natal, chá de bebê, festa de família e na empresa.",
   alternates: { canonical: "/artigos" },
-  openGraph: { type: "website", url: "/artigos", siteName: SITE_NAME },
+  openGraph: { type: "website", url: "/artigos", siteName: SITE_NAME, locale: "pt_BR", images: [OG_IMAGE] },
 };
 
 export default function ArtigosPage() {

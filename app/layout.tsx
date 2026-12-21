@@ -5,6 +5,8 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
+const GTM_ID = "GTM-WJNXCJDX";
+
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 const fredoka = Fredoka({ variable: "--font-fredoka", subsets: ["latin"], weight: ["500", "600", "700"] });
@@ -32,6 +34,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable} ${fredoka.variable} h-full antialiased`}>
       <head>
         <script id="consent-default" dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
+        {/* Google Tag Manager: carrega depois do consentimento padrão (negado) acima. */}
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+        <script id="gtm-init" dangerouslySetInnerHTML={{ __html: "gtag('js', new Date());" }} />
       </head>
       <body className="min-h-full flex flex-col">
         {children}
