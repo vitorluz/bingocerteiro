@@ -6,7 +6,7 @@ import { ArtigoCard, CATEGORY_COLORS } from "@/components/ArtigoCard";
 import { JsonLd } from "@/components/JsonLd";
 import { formatDate, getArtigo, getArtigos, getRelacionados } from "@/lib/artigos";
 import { artigoSchema } from "@/lib/schema";
-import { SITE_NAME } from "@/lib/site";
+import { isoDateTime, SITE_NAME } from "@/lib/site";
 
 export function generateStaticParams() {
   return getArtigos().map((a) => ({ slug: a.slug }));
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps<"/artigos/[slug]">)
       description: artigo.description,
       siteName: SITE_NAME,
       locale: "pt_BR",
-      publishedTime: artigo.date,
+      publishedTime: isoDateTime(artigo.date),
       images: [image],
     },
     twitter: { card: "summary_large_image", title: artigo.title, description: artigo.description, images: [image] },

@@ -36,3 +36,8 @@ export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "";
 
 /** Data da última revisão da política de privacidade e dos termos. */
 export const LEGAL_UPDATED_AT = "2026-12-20";
+
+/** Data "AAAA-MM-DD" como datetime ISO 8601 no horário de Brasília; o Google pede hora e fuso. */
+export function isoDateTime(date: string): string {
+  return `${date}T00:00:00-03:00`;
+}

@@ -1,4 +1,4 @@
-import { LEGAL_UPDATED_AT, OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
+import { isoDateTime, LEGAL_UPDATED_AT, OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Artigo } from "@/lib/artigos";
 
 type Node = Record<string, unknown>;
@@ -101,7 +101,7 @@ export function aboutSchema(name: string, description: string): Node {
 }
 
 export function legalSchema(path: string, name: string, description: string): Node {
-  return graph(...pageNodes({ path, name, description, extra: { dateModified: LEGAL_UPDATED_AT } }));
+  return graph(...pageNodes({ path, name, description, extra: { dateModified: isoDateTime(LEGAL_UPDATED_AT) } }));
 }
 
 export function artigosSchema(name: string, description: string, artigos: Artigo[]): Node {
@@ -142,8 +142,8 @@ export function artigoSchema(artigo: Artigo): Node {
     headline: artigo.title,
     description: artigo.description,
     image: { "@type": "ImageObject", url: `${url}/image1`, width: 1200, height: 630 },
-    datePublished: artigo.date,
-    dateModified: artigo.date,
+    datePublished: isoDateTime(artigo.date),
+    dateModified: isoDateTime(artigo.date),
     inLanguage: "pt-BR",
     articleSection: artigo.category,
     keywords: artigo.keywords,
